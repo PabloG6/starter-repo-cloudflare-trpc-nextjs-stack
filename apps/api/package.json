@@ -1,0 +1,22 @@
+{
+	"name": "@workspace/api",
+	"type": "module",
+	"exports": {
+		"./src/router": "./src/router.ts"
+	},
+	"scripts": {
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy --minify",
+		"cf-typegen": "wrangler types --env-interface CloudflareBindings"
+	},
+	"dependencies": {
+		"@trpc/server": "^11.0.0",
+		"superjson": "^2.2.5",
+		"zod": "^4.1.12",
+		"@workspace/shared": "workspace:*"
+	},
+	"devDependencies": {
+		"wrangler": "^4.48.0",
+		"typescript": "^5.3.3"
+	}
+}
